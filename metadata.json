@@ -1,0 +1,6 @@
+{
+  "name": "EASYLYN",
+  "description": "Plataforma de testes neuropsicológicos gamificados com relatórios detalhados e laudos clínicos gerados por inteligência artificial para profissionais de saúde.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
